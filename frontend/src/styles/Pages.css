@@ -1,0 +1,33 @@
+.page-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+}
+
+.not-found-card {
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  background: white;
+  padding: 60px 40px;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.not-found-card h1 {
+  font-size: 32px;
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.not-found-card p {
+  color: var(--text-light);
+  margin-bottom: 30px;
+}
+
+.not-found-card .btn {
+  display: inline-block;
+}
